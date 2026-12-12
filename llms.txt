@@ -5,6 +5,4 @@
 ## Products
 
 - [HVO](https://portal.nalyx.dev/): the push-to-deploy platform. Builds, deploys and watches apps from Git; previews, databases, logs, traces, errors; MCP and REST for AI agents. Docs for agents: https://portal.nalyx.dev/llms.txt
-- [Bridge](https://bridge.nalyx.dev/): coordinate humans and AI agents as one software team (an MCP server inside your AI harness).
-- [NexusContext](https://nc.nalyx.dev/): local codebase intelligence for AI agents (self-hosted MCP daemon, knowledge graph over code).
-- [Myelin](https://ml.nalyx.dev/): turns repeated procedures in agentic coding sessions into agent skills.
+- [NexusContext](https://nc.nalyx.dev/): local codebase intelligence for AI agents (self-hosted MCP daemon, knowledge graph over code, plus skills learned from agent sessions).
