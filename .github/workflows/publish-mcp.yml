@@ -1,0 +1,44 @@
+# Publishes HVO's listing to the official MCP Registry with GitHub's own
+# sign-in (OIDC): no keys or DNS records. Follows the registry's documented
+# workflow (pinned publisher, signature verified). Runs when the listing
+# changes, or by hand; bump "version" in mcp/hvo/server.json each time.
+name: Publish to the MCP Registry
+on:
+  push:
+    branches: [main]
+    paths: [mcp/hvo/server.json]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+env:
+  MCP_PUBLISHER_VERSION: v1.8.26
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install cosign
+        uses: sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6 # v4.1.2
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          archive="mcp-publisher_linux_amd64.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+      - name: Validate
+        working-directory: mcp/hvo
+        run: ../../mcp-publisher validate
+      - name: Authenticate to MCP Registry
+        working-directory: mcp/hvo
+        run: ../../mcp-publisher login github-oidc
+      - name: Publish
+        working-directory: mcp/hvo
+        run: ../../mcp-publisher publish

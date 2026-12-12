@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.devNalyx/hvo",
+  "title": "HVO, the push-to-deploy platform",
+  "description": "Deploy and operate apps from Git: builds, previews, logs, traces, errors, releases and rollbacks.",
+  "version": "0.2.582",
+  "websiteUrl": "https://portal.nalyx.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://portal.nalyx.dev/api/tenant/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <HVO API key>. Create one in the portal: Developers, API keys.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/devNalyx/devnalyx.github.io",
+    "source": "github",
+    "subfolder": "mcp/hvo"
+  }
+}

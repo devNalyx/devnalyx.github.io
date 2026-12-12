@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nalyx · tools for software teams and their AI agents</title>
+<meta name="description" content="Nalyx builds tools for software teams that work with AI agents: HVO to deploy and run apps, Bridge to coordinate people and agents, NexusContext for codebase intelligence, Myelin for agent skills.">
+<link rel="canonical" href="https://nalyx.dev/">
+<meta property="og:title" content="Nalyx · tools for software teams and their AI agents">
+<meta property="og:description" content="HVO, Bridge, NexusContext and Myelin: deploy, coordinate, understand and improve, for people and AI agents.">
+<meta property="og:url" content="https://nalyx.dev/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Nalyx",
+  "url": "https://nalyx.dev/",
+  "sameAs": ["https://github.com/devNalyx"],
+  "owns": [
+    {"@type": "SoftwareApplication", "name": "HVO", "url": "https://portal.nalyx.dev/", "applicationCategory": "DeveloperApplication", "description": "The push-to-deploy platform: builds, previews, databases, logs, traces and errors from your Git repositories; usable by AI agents over MCP."},
+    {"@type": "SoftwareApplication", "name": "Bridge", "url": "https://bridge.nalyx.dev/", "applicationCategory": "DeveloperApplication", "description": "Coordinate humans and AI agents as one software team, inside the AI tools you already use."},
+    {"@type": "SoftwareApplication", "name": "NexusContext", "url": "https://nc.nalyx.dev/", "applicationCategory": "DeveloperApplication", "description": "Local codebase intelligence for AI agents: a self-hosted MCP daemon with a knowledge graph over your code."},
+    {"@type": "SoftwareApplication", "name": "Myelin", "url": "https://ml.nalyx.dev/", "applicationCategory": "DeveloperApplication", "description": "Turns repeated procedures in agentic coding sessions into living agent skills."}
+  ]
+}
+</script>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f2e7; --fg:#1b170c; --mute:#6b6350; --line:#e2dccb; --acc:#2f7d4f; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161309; --fg:#f3eee0; --mute:#a59c86; --line:#2e2a1e; --acc:#6cc08b; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 12vh 24px 64px; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height:1.1; margin:0 0 .4em; letter-spacing:-.02em; }
+  .lead { font-size:1.2rem; color:var(--mute); max-width: 42em; margin:0 0 3rem; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap:16px; }
+  a.card { display:block; padding:22px; border:1px solid var(--line); border-radius:12px; color:inherit; text-decoration:none; }
+  a.card:hover { border-color: var(--acc); }
+  .card h2 { margin:0 0 .3em; font-size:1.25rem; }
+  .card p { margin:0; color:var(--mute); font-size:.97rem; }
+  .card .go { display:inline-block; margin-top:.8em; color:var(--acc); font-weight:600; font-size:.95rem; }
+  footer { margin-top:4rem; color:var(--mute); font-size:.9rem; }
+  footer a { color:inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Nalyx</h1>
+  <p class="lead">Tools for software teams that work with AI agents: deploy and run your apps, coordinate people and agents, give agents real knowledge of your code, and turn good practice into reusable skills.</p>
+  <div class="grid">
+    <a class="card" href="https://portal.nalyx.dev/">
+      <h2>HVO</h2>
+      <p>The push-to-deploy platform. Push your code; HVO builds it without a Dockerfile, deploys it, gives you previews, databases, logs, traces and errors, and lets your AI agents operate it over MCP.</p>
+      <span class="go">portal.nalyx.dev →</span>
+    </a>
+    <a class="card" href="https://bridge.nalyx.dev/">
+      <h2>Bridge</h2>
+      <p>Coordinate humans and AI agents as one software team: presence, events and act-back, inside the AI tools you already use.</p>
+      <span class="go">bridge.nalyx.dev →</span>
+    </a>
+    <a class="card" href="https://nc.nalyx.dev/">
+      <h2>NexusContext</h2>
+      <p>Local codebase intelligence for AI agents: a self-hosted MCP daemon with a knowledge graph over your code. No embeddings, no vector store.</p>
+      <span class="go">nc.nalyx.dev →</span>
+    </a>
+    <a class="card" href="https://ml.nalyx.dev/">
+      <h2>Myelin</h2>
+      <p>Turns the procedures you repeat in agentic coding sessions into living agent skills.</p>
+      <span class="go">ml.nalyx.dev →</span>
+    </a>
+  </div>
+  <footer>© 2026 Nalyx · <a href="https://github.com/devNalyx">GitHub</a> · <a href="/llms.txt">llms.txt</a></footer>
+</main>
+</body>
+</html>
