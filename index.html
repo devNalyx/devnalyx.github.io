@@ -37,6 +37,12 @@
   .card h2 { margin:0 0 .3em; font-size:1.25rem; }
   .card p { margin:0; color:var(--mute); font-size:.97rem; }
   .card .go { display:inline-block; margin-top:.8em; color:var(--acc); font-weight:600; font-size:.95rem; }
+  .past { margin-top:3.5rem; }
+  .past h3 { font-size:1rem; text-transform:uppercase; letter-spacing:.08em; color:var(--mute); margin:0 0 .3em; }
+  .past > p { color:var(--mute); margin:0 0 1rem; font-size:.95rem; }
+  .past a.card { padding:16px 18px; border-style:dashed; }
+  .past .card h2 { font-size:1.05rem; }
+  .tag { font-size:.75rem; font-weight:600; color:var(--mute); border:1px solid var(--line); border-radius:99px; padding:1px 8px; margin-left:.4em; vertical-align:middle; }
   footer { margin-top:4rem; color:var(--mute); font-size:.9rem; }
   footer a { color:inherit; }
 </style>
@@ -58,6 +64,24 @@
       <span class="go">nc.nalyx.dev →</span>
     </a>
   </div>
+  <section class="past">
+    <h3>Earlier work</h3>
+    <p>Projects we built and have stopped developing. Their pages and code stay up for the record.</p>
+    <div class="grid">
+      <a class="card" href="https://bridge.nalyx.dev/">
+        <h2>Bridge <span class="tag">archived</span></h2>
+        <p>Coordinate humans and AI agents as one software team: presence, events and act-back, inside the AI tools you already use.</p>
+      </a>
+      <a class="card" href="https://ml.nalyx.dev/">
+        <h2>Myelin <span class="tag">now in NexusContext</span></h2>
+        <p>Turned the procedures you repeat in agentic coding sessions into living agent skills.</p>
+      </a>
+      <a class="card" href="https://0x.nalyx.dev/">
+        <h2>0x <span class="tag">first vision</span></h2>
+        <p>The original Nalyx vision page, where this all started.</p>
+      </a>
+    </div>
+  </section>
   <footer>© 2026 Nalyx · <a href="https://github.com/devNalyx">GitHub</a> · <a href="/llms.txt">llms.txt</a></footer>
 </main>
 </body>
