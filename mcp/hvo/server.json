@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.devNalyx/hvo",
-  "title": "HVO, the push-to-deploy platform",
-  "description": "Deploy and operate apps from Git: builds, previews, logs, traces, errors, releases and rollbacks.",
-  "version": "0.2.582",
+  "title": "HVO: Git to production, run by your team and AI agents",
+  "description": "From Git to production, run by your team and your AI agents: deploy, secure and observe apps.",
+  "version": "0.2.609",
   "websiteUrl": "https://portal.nalyx.dev",
   "remotes": [
     {
